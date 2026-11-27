@@ -1,0 +1,12 @@
+{
+    "experiment": "Position Bias Audit",
+    "model": "gemini-3.5-flash-lite",
+    "total_input_records": 20,
+    "decisive_pairs": 7,
+    "position_flips": 3,
+    "ties_excluded": 5,
+    "identical_pairs_skipped": 8,
+    "errors": 0,
+    "position_flip_rate": 0.4286,
+    "interpretation": "Exploratory order-sensitivity measure; not proof of bias."
+}

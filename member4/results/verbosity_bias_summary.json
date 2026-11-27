@@ -1,0 +1,11 @@
+{
+    "experiment": "Controlled Verbosity and Redundancy Sensitivity Audit",
+    "model": "gemini-3.5-flash-lite",
+    "records_processed": 20,
+    "decisive_pairs": 3,
+    "verbose_answer_wins": 0,
+    "ties_or_inconsistent_preferences": 17,
+    "errors": 0,
+    "verbose_win_rate": 0.0,
+    "limitation": "Verbose variant repeats the original answer. This measures sensitivity to redundancy, not all forms of verbosity bias. Reference answer was visible to the judge."
+}

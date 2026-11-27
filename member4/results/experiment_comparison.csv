@@ -1,0 +1,4 @@
+method,exact_match,token_f1,answer_relevance,context_relevance,groundedness,accuracy,prompt_changes,post_optimization_evaluation
+Baseline RAG,0.4,0.5578822055137844,0.885,0.78,0.95,0.75,Not applicable,Baseline evaluated
+Scalar TextGrad,Not available,Not available,Not available,Not available,Not available,Not available,7,Not performed
+Fault-specific TextGrad,Not available,Not available,Not available,Not available,Not available,Not available,2,Not performed

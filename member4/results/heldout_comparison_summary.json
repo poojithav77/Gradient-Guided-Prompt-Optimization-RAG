@@ -1,0 +1,18 @@
+{
+  "experiment": "Held-out performance comparison",
+  "questions": 13,
+  "methods": {
+    "Baseline RAG": {
+      "exact_match": 0.38461538461538464,
+      "token_f1": 0.5670715249662618
+    },
+    "Scalar TextGrad": {
+      "exact_match": 0.46153846153846156,
+      "token_f1": 0.635897435897436
+    },
+    "Fault-specific TextGrad": {
+      "exact_match": 0.3076923076923077,
+      "token_f1": 0.4968864468864469
+    }
+  }
+}

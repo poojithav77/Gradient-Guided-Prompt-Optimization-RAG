@@ -1,0 +1,69 @@
+{
+    "experiment": "Baseline vs TextGrad Optimization Comparison",
+    "baseline_metrics": {
+        "exact_match": 0.4,
+        "token_f1": 0.5578822055137844,
+        "average_judge_scores": {
+            "answer_relevance": 0.885,
+            "context_relevance": 0.78,
+            "groundedness": 0.95,
+            "accuracy": 0.75
+        },
+        "fault_counts": {
+            "retrieval_fault": 4,
+            "reasoning_fault": 1,
+            "hallucination_fault": 1,
+            "no_fault": 14
+        }
+    },
+    "optimizer_statistics": {
+        "scalar_feedback": {
+            "log_entries": 7,
+            "prompt_changes": 7,
+            "average_optimizer_score": 0.8929
+        },
+        "fault_specific": {
+            "log_entries": 7,
+            "prompt_changes": 2,
+            "average_optimizer_score": null
+        }
+    },
+    "optimizer_records_processed": 2,
+    "comparison_rows": [
+        {
+            "method": "Baseline RAG",
+            "exact_match": 0.4,
+            "token_f1": 0.5578822055137844,
+            "answer_relevance": 0.885,
+            "context_relevance": 0.78,
+            "groundedness": 0.95,
+            "accuracy": 0.75,
+            "prompt_changes": "Not applicable",
+            "post_optimization_evaluation": "Baseline evaluated"
+        },
+        {
+            "method": "Scalar TextGrad",
+            "exact_match": "Not available",
+            "token_f1": "Not available",
+            "answer_relevance": "Not available",
+            "context_relevance": "Not available",
+            "groundedness": "Not available",
+            "accuracy": "Not available",
+            "prompt_changes": 7,
+            "post_optimization_evaluation": "Not performed"
+        },
+        {
+            "method": "Fault-specific TextGrad",
+            "exact_match": "Not available",
+            "token_f1": "Not available",
+            "answer_relevance": "Not available",
+            "context_relevance": "Not available",
+            "groundedness": "Not available",
+            "accuracy": "Not available",
+            "prompt_changes": 2,
+            "post_optimization_evaluation": "Not performed"
+        }
+    ],
+    "conclusion": "Baseline quality metrics are available. Scalar and fault-specific prompt optimization statistics are available, but post-optimization RAG quality metrics are missing. Therefore, no performance winner can be established.",
+    "limitation": "A fair three-way comparison requires running both optimized prompt configurations on the same held-out questions and evaluating their generated answers."
+}
