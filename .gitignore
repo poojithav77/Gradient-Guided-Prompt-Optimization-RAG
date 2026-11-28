@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Large datasets
+data/
+
+# Generated FAISS indexes
+indexes/
+
+# Local outputs
+outputs/
+
+# Environment secrets
+.env
+.env.*
+
+# IDE
+.vscode/
